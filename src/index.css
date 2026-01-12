@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/*Estilos del calendario*/
+
+/*Ancho calendario*/
+.fc-direction-ltr{
+  width: 100%;
+}
+
+/*Boton de hoy y flechas para cambio de mes*/
+.fc-prev-button,
+.fc-next-button,
+.fc-today-button,
+ .fc-button {
+  background-color: #9175ee !important; /* Indigo Tailwind */
+  color: white !important;
+}
+
+.fc-prev-button:hover,
+.fc-next-button:hover,
+.fc-today-button:hover,
+ .fc-button:hover {
+  background-color: #6366f1 !important; /* Indigo más oscuro */
+}
+
+/*Punto y hora de evento*/
+.fc-daygrid-event-dot{
+  display: none;
+}
+.fc-event-time{
+  font-weight: bold;
+}
+
+/*Modal*/
+/*Horario modal*/
+.custom-time-picker .react-time-picker__inputGroup__input{
+  outline: none !important;
+}
+
+.custom-time-picker .react-time-picker__inputGroup {
+  padding: 0.25rem !important;
+}
+
+/*Flechas carrusel*/
+.swiper-button-prev,
+.swiper-button-next {
+  color: black;
+}
+
+.dark .swiper-button-prev,
+.dark .swiper-button-next {
+  color: white;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 24px;
+}
+
+.my-swiper {
+  --swiper-navigation-size: 25px;
+}
